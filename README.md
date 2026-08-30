@@ -85,4 +85,4 @@ A ideia é continuar evoluindo o projeto conforme avanço nos meus estudos, adic
 
 Estudante de Análise e Desenvolvimento de Sistemas (ADS) — 2º período.
 
-🎯 Buscando minha primeira oportunidade de estágio na área de Tecnologia da Informação.
+Buscando minha primeira oportunidade de estágio na área de Tecnologia da Informação.
